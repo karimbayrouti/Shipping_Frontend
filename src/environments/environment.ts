@@ -10,7 +10,7 @@ import type { AppEnvironment } from './environment.model';
  */
 export const environment: AppEnvironment = {
   production: true,
- apiUrl: 'https://moc-api-karim-dev-cjd9gkhbg3cuhzba.italynorth-01.azurewebsites.net/api',
+ apiUrl: 'https://example.com/api',
   useMockApi: false,
   features: {
     developerPlayground: false,
