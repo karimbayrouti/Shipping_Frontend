@@ -6,11 +6,11 @@ the source of truth for product identity, navigation, layouts and UX.
 Built on Angular 21 · standalone components · Signals · strict TypeScript ·
 SCSS design tokens · Arabic/English with runtime RTL/LTR.
 
-**Shipped end-to-end:** containerized with Docker, deployed to Azure App
-Service via a GitHub Actions CI/CD pipeline that runs on every push to
-`master`.
-
-Status: the app is live. GitHub Actions deploys are currently failing on the Deploy to Azure Web App step with a 401 Unauthorized, caused by a stale AZURE_WEBAPP_PUBLISH_PROFILE secret after the App Service was recreated. The site itself still serves the last successful deploy. A fresh publish profile needs to be generated and the secret updated to restore the pipeline.
+**My part:** a colleague gave me this Angular app to learn from and work on, so
+I didn't build the interface myself. I added the Docker setup, two CI/CD
+pipelines (GitHub Actions and Azure DevOps), the Azure App Service deployment,
+and the API service and employee directory page that connect the app to a
+backend. I also found and fixed the deployment failures described below.
 
 ![Shipments page](shipments-screenshot.png)
 
